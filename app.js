@@ -1,4 +1,4 @@
-const restartBtn = document.querySelector("#restartBtn");
+﻿const restartBtn = document.querySelector("#restartBtn");
 const backBtn = document.querySelector("#backBtn");
 const chapterLabelNode = document.querySelector("#chapterLabel");
 const roundLabelNode = document.querySelector("#roundLabel");
@@ -34,13 +34,13 @@ const leaderStatLabels = {
 const zeroAnalyst = { judgment: 0, execution: 0, niuma: 0, network: 0, pressure: 0 };
 const zeroLeader = { judgment: 0, execution: 0, background: 0, reliable: 0, dad: 0 };
 const avatarUrls = {
-  huang: "./assets/avatars/huang.png",
-  zhao: "./assets/avatars/zhao.png",
-  du: "./assets/avatars/du.png",
-  digital: "./assets/avatars/digital.png",
-  semiconductor: "./assets/avatars/semiconductor.png",
-  newenergy: "./assets/avatars/newenergy.png",
-  healthcare: "./assets/avatars/healthcare.png",
+  huang: "./assets/avatars/huang.jpg",
+  zhao: "./assets/avatars/zhao.jpg",
+  du: "./assets/avatars/du.jpg",
+  digital: "./assets/avatars/digital.jpg",
+  semiconductor: "./assets/avatars/semiconductor.jpg",
+  newenergy: "./assets/avatars/newenergy.jpg",
+  healthcare: "./assets/avatars/healthcare.jpg",
 };
 
 const projectSourceRules = {
@@ -1559,3 +1559,4 @@ function avatarSvg(kind) {
 backBtn.addEventListener("click", goBack);
 restartBtn.addEventListener("click", restart);
 render();
+
