@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>牛牛资本：分析员晋级之路</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <aside class="status-rail" aria-label="人物数值">
+        <section class="status-card">
+          <p class="eyebrow">Analyst</p>
+          <div id="analystAvatar" class="toon blank" aria-hidden="true"></div>
+          <h2 id="analystName">未选择分析员</h2>
+          <div id="analystStats" class="stat-chart"></div>
+        </section>
+
+        <section class="status-card">
+          <p class="eyebrow">Leader</p>
+          <div id="leaderAvatar" class="toon blank leader" aria-hidden="true"></div>
+          <h2 id="leaderName">未选择负责人</h2>
+          <div id="leaderStats" class="stat-chart"></div>
+        </section>
+      </aside>
+
+      <section class="game-card" aria-live="polite">
+        <header class="card-head">
+          <div>
+            <p class="eyebrow" id="chapterLabel">入职日</p>
+            <h1 id="sceneTitle">牛牛资本：分析员晋级之路</h1>
+          </div>
+
+          <div class="header-actions">
+            <button id="backBtn" class="restart" type="button" aria-label="返回上一步" title="返回上一步">↶</button>
+            <button id="restartBtn" class="restart" type="button" aria-label="重新开始" title="重新开始">↻</button>
+          </div>
+        </header>
+
+        <div class="context-row">
+          <span id="roundLabel">第 0 章</span>
+          <span id="sceneType">Offer Letter</span>
+        </div>
+
+        <div id="storyText" class="story-text"></div>
+        <div id="choices" class="choices"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
